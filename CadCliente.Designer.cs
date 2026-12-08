@@ -327,6 +327,7 @@
             btnCadastrar.TabIndex = 31;
             btnCadastrar.Text = "Cadastrar";
             btnCadastrar.UseVisualStyleBackColor = false;
+            btnCadastrar.Click += btnCadastrar_Click;
             // 
             // rbOutro
             // 
